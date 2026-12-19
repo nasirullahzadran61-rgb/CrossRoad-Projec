@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <title>
+            Take your time
+        </title>
+        
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.10.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.10.1/core.js"></script>
+
+
+    <py-config>
+        packages = ["requests", "pyodide-http"]
+        
+    </py-config>
+    
+</head>
+     
+<body>
+        <py-script src= "DryWatch_Demo.py"></py-script>
+        
+            <form py-submit="run_weather"> 
+
+         <label for="fname">Please Enter your answer:</label>
+         <input type="text" id="fname" name="fname" placeholder="Your City">
+              <div> 
+              <div id="output"> 
+
+              </div>
+                <button type="submit">Submit</button>
+
+              </div>
+
+            </form>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+
+
+</html>
