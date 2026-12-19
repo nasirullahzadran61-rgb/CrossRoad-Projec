@@ -69,7 +69,7 @@ def run_weather(event):
             rain = get_average(rain_dict) 
             wind = get_average(wind_dict)
 
-            output_box.innerText = (f"---- Last 30 days average: {temp}°C, {rain} mm/day of rain, {wind} m/s of wind ----\n")
+            output_box.innerText = (f"Last 30 days average: 🌡️{temp}°C\n 🌧️{rain} mm/day of rain\n 🍃{wind} m/s of wind. \n")
 
 
             if temp == -999 or rain < 0 or wind < 0:

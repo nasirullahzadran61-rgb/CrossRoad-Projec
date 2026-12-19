@@ -2,37 +2,77 @@
 
 <html>
     <head>
+        <link rel="stylesheet" href="style.css">
         <title>
-            Take your time
+            🌾Dry Watch 
         </title>
+        
         
     <link rel="stylesheet" href="https://pyscript.net/releases/2024.10.1/core.css">
     <script type="module" src="https://pyscript.net/releases/2024.10.1/core.js"></script>
 
-
+     
     <py-config>
         packages = ["requests", "pyodide-http"]
         
     </py-config>
     
-</head>
-     
+</head>   
 <body>
-        <py-script src= "DryWatch_Demo.py"></py-script>
+
         
+    
+        <py-script src= "DryWatch_Demo.py"></py-script>
+        <div class="top-rectangle">
+
+            <div class="top-rectangle">
+    <span class="contact-title">💬 Wana to contact me ;) ?</span>
+    
+    <div class="top-links">
+        <a href="mailto:nasirullahzadran61@gmail.com">Email</a>
+        <a href="https://www.instagram.com/nasirullahzadran.61/" target="_blank">Instagram</a>
+        <a href="https://www.youtube.com/@magma_man61" target="_blank">Youtube</a>
+        <a href="https://x.com/Magma_man61" target="_blank">X</a>
+    </div>
+</div>
+
+
+
+        </div>
             <form py-submit="run_weather"> 
+                <h1>🌾 DryWatch</h1>
+<p class="subtitle">Check 30-day rainfall, wind, and drought conditions for any city.</p>
+
 
          <label for="fname">Please Enter your answer:</label>
-         <input type="text" id="fname" name="fname" placeholder="Your City">
+         <div class="search-row">
+         <svg width="20" height="20" viewBox="0 0 24 24" fill="#e11d48" xmlns="http://w3.org">
+  <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+</svg>
+</div>
+ <input type="text" id="fname" name="fname" placeholder="Example: San francisco ">
               <div> 
               <div id="output"> 
-
               </div>
                 <button type="submit">Submit</button>
-
               </div>
+        
 
-            </form>
+</form>
+
+
+         <footer class="credits">
+    <p>
+        Built by <strong> Magma </strong> for Hack Club Crossroads🥳 <br>
+        Powerd by Nasa Satelite API </br>
+    </p>
+    <div class="credits-links">
+
+        <a href="https://github.com/nasirullahzadran61-rgb" target="_blank">Github</a>
+        <span>•</span>
+        <a href="https://hackatime.hackclub.com/@Magma_61" target="_blank">Hacktime</a>
+    </div>
+</footer>
 
 
 
